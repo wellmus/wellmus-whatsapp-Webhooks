@@ -1,0 +1,6 @@
+{
+  "name": "wellmus-whatsapp-webhook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WhatsApp Cloud API webhook for Wellmus (Meta verification + event logging only)"
+}
